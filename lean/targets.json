@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-093916-8C28-KorskyFiniteUpperBoundForProgressionFreeSubsetSums",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "abe72b3a65debffbed192f275fdb9bbb55f99dc3280c65823c2a01c39b5885e0",
+      "source": {
+        "revision": "c51c5f7cca5d180c54fcb23c098b8e7187ed8e1b",
+        "path": "README.md",
+        "sha256": "e40fdcd724301ca2f3848b5a2a2822b7b8d096007634a51ac8f3319425e05903",
+        "authors": [
+          "Samuel Korsky"
+        ],
+        "locator": "arXiv:2606.24139v1, printed p. 3, Theorem 1.3, inequality (1.9) with the parameters in (1.8). Proof in Section 6, printed p. 13.",
+        "prior_credit": "Paul Erdős and András Sárközy posed the original estimation problem. Samuel Korsky proved this finite upper bound in Theorem 1.3 using the distinct generators supplied by his graph construction in Theorem 6.3."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a finite set $A$ of positive integers, its set of subset sums is\n\n$$H(A)=\\left\\{\\sum_{a\\in B}a\\mid B\\subseteq A\\right\\}.$$\n\nThe empty subset contributes $0$. Let $g_k(n)$ be the least positive integer $N$ for which there is an $n$-element set $A\\subseteq\\{1,\\ldots,N\\}$ such that $H(A)$ contains no nonconstant $k$-term arithmetic progression. Such a progression consists of $x,x+d,\\ldots,x+(k-1)d$ with $d>0$.\n\nUnder the assumptions below, define\n\n$$q_{p,k}=\\min\\{p,k\\}-1,\\qquad \\rho_{p,k}(n)=\\max\\left\\{q_{p,k}-1,\\left\\lceil\\frac{2n}{q_{p,k}}\\right\\rceil\\right\\}.$$\n\nThen\n\n$$g_k(n)<2p^{\\rho_{p,k}(n)-1}.$$",
+          "title": "Korsky’s finite upper bound for avoiding arithmetic progressions in subset sums",
+          "value": "The strict finite bound applies to every progression length of at least three, every prime of at least three, and every positive number of generators."
+        },
+        "zh": {
+          "statement": "设 $A$ 是由正整数组成的有限集合，其子集和集合为\n\n$$H(A)=\\left\\{\\sum_{a\\in B}a\\mid B\\subseteq A\\right\\}.$$\n\n空子集的和为 $0$。记 $g_k(n)$ 为满足下述条件的最小正整数 $N$。存在含 $n$ 个元素的集合 $A\\subseteq\\{1,\\ldots,N\\}$，使得 $H(A)$ 中没有非常值的 $k$ 项等差数列。这种数列形如 $x,x+d,\\ldots,x+(k-1)d$，其中 $d>0$。\n\n在下列假设下，定义\n\n$$q_{p,k}=\\min\\{p,k\\}-1,\\qquad \\rho_{p,k}(n)=\\max\\left\\{q_{p,k}-1,\\left\\lceil\\frac{2n}{q_{p,k}}\\right\\rceil\\right\\}.$$\n\n则有\n\n$$g_k(n)<2p^{\\rho_{p,k}(n)-1}.$$",
+          "title": "Korsky 关于子集和避开等差数列的有限上界",
+          "value": "该严格上界适用于每个至少为三的等差数列长度、每个至少为三的素数以及每个正的生成元个数。"
+        }
+      }
+    }
+  }
 }
